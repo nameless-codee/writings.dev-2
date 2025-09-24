@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Writings.dev — Curated articles for developers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prata&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header container">
+    <a class="brand" href="#">writings.dev</a>
+    <nav class="main-nav">
+      <a href="#categories">categories</a>
+      <a href="#articles">articles</a>
+      <a href="#about">about</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-logo" aria-hidden="true">
+        <img src="public/Logo.png" alt="Logo">
+      </div>
+      <h1>Writings for Developers</h1>
+      <p class="subtitle">Curated collection of articles for busy developers</p>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- Category pills -->
+    <section id="categories" class="categories container">
+      <button class="pill ghost" aria-label="grid toggle" title="View as grid">
+        <span class="icon">&#xF00A;</span>
+      </button>
+      <div class="pill-row" role="tablist">
+        <a role="tab" class="pill active" href="#">JavaScript</a>
+        <a role="tab" class="pill" href="#">DevOps</a>
+        <a role="tab" class="pill" href="#">Cloud</a>
+        <a role="tab" class="pill" href="#">Terraform</a>
+        <a role="tab" class="pill" href="#">Architecture</a>
+        <a role="tab" class="pill" href="#">Scalability</a>
+        <a role="tab" class="pill" href="#">Explainers</a>
+      </div>
+    </section>
+
+    <!-- Articles grid -->
+    <section id="articles" class="articles container">
+      <div class="grid">
+        <!-- Card template repeated -->
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_1.png" alt="Laptop coding" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_2.png" alt="Green snake" /></a>
+          <div class="card-body">
+            <h3><a href="#">Python for the Absolute beginners</a></h3>
+            <p>Python is the most popular programming language out there and is useful for so many different industries.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_3.png" alt="Whale in the sea" /></a>
+          <div class="card-body">
+            <h3><a href="#">Docker from Zero to Hero</a></h3>
+            <p>Learn what is Docker and how Docker is used in the whole software development process.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_4.png" alt="Gears" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_5.png" alt="Wooden path" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_6.png" alt="Man standing by lake" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_7.png" alt="Sunset" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_8.png" alt="Plants" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="#"><img src="public/image_9.png" alt="Winter river" /></a>
+          <div class="card-body">
+            <h3><a href="#">Build continuous integration pipelines with GitHub Actions</a></h3>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <div class="meta">
+                <span>June 24, 2022</span>
+                <span class="dot">.</span>
+                <span>DevOps</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <nav class="pagination" aria-label="Pagination">
+        <a class="prev" href="#">Previous</a>
+        <a class="page" href="#">1</a>
+        <a class="page current" href="#">2</a>
+        <a class="page" href="#">3</a>
+        <a class="page" href="#">4</a>
+        <a class="page" href="#">5</a>
+        <a class="next" href="#">Next</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>writings.dev</span>
+      <a class="badge" href="#">by @kamalnfy</a>
+      <span class="spacer"></span>
+      <a class="badge twitter" href="#">Follow @writingsdev</a>
+    </div>
+  </footer>
+
+  <!-- Small helper for icon demo only -->
+  <script>
+    // Replace the unicode icon with a simple SVG (decorative only)
+    const icon = document.querySelector('.pill.ghost .icon');
+    if (icon) icon.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>';
+  </script>
+</body>
+</html>
